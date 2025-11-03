@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Test visual para confirmar carga de CSS */
+body::after {
+  content: 'CSS OK';
+  position: fixed;
+  bottom: 8px;
+  right: 8px;
+  font-size: 10px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  padding: 2px 4px;
+  border-radius: 3px;
+  z-index: 9999;
+}
+
+
